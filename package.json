@@ -20,7 +20,7 @@
   "author": "Omar Atta",
   "license": "MIT",
   "dependencies": {
-    "adm-zip": "^0.4.16",
+    "adm-zip": "^0.6.0",
     "dotenv": "^8.2.0",
     "node-fetch": "^2.6.0"
   },
